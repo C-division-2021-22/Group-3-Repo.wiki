@@ -1,6 +1,7 @@
 # TEAM MENTOR : KRISHNA PAI
 |SI.NO|NAME|BRANCH|HOBBIES|ADDRESS|PHOTO|
 |---|------------------|-------------|----------------|-------|-----|
-|1.|VAISHNAVI NANADIKAR|ELECTRICAL & ELECTRONICS|READING BOOKS,MUSIC DANCE||BELAGUM|!<img src="https://user-
-images.githubusercontent.com/105493718/168458454-88dc87eb-bbdf-4929-aa46-47d640357f2a.jpg" width=100>|
+
+|1.|VAISHNAVI NANADIKAR|ELECTRICAL & ELECTRONICS|READING BOOKS,MUSIC DANCE||BELAGUM|!<![1652591004306](https://user-images.githubusercontent.com/105493718/168522947-c9e26e1b-6953-4779-9096-52d771267ead.jpg)
+
  
