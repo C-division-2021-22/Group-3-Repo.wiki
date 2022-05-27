@@ -47,8 +47,9 @@ Step 2:Prepare a list of design constraints
 |-----|---------|
 |1|speed regulation of spice intaking|
 |2|It should have to control overloading of voltage|
-|3|
-|4|
+|3|It should be light weight
+|4|It should be an solar dependent machine
 #### Problem definition version 1.3:-
+
 
 
