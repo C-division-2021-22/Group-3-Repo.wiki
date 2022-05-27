@@ -17,7 +17,10 @@ A hotel needs a spice mixing/barbeque spice mixing machine so that it can reduce
 |12|How many different type of spice you want to add in 1 time?|4|Yes| | |
 |13|Do you need a overload button|Yes| |Yes| |
 |14|What extra features do you need?|Yes| |Yes| |
-|15|Do you need indication of mixing completion?|Yes| |Yes| | 
+|15|Do you need indication of mixing completion?|Yes| |Yes| |
+|16|Should the machine be user friendly?|yes|yes| | |
+|17|which colour machine you want?|black| | |yes|
+
 ###  1.2 Identifying Client's Objective
 Step 1:Prepare a list of design objectives
 |Sl.no|objectives|
