@@ -1,4 +1,3 @@
-# Introduction to group-3
 ## Group mentor=Krishna pai
 |SL.NO.|NAME|BRANCH|HOBBIES|ADDRESS|PHOTO|
 |------|----|------|-------|-------|-----|
