@@ -1,4 +1,6 @@
- #Team number-03
+ # Need Statement
+A hotel needs a spice mixing/barbeque spice mixing machine so that it can reduce the time and manual effort.
+## 1.1 Question and Answers
 |Sl.no|Questions|Answers|Objective|Function|Constrain|
 |-----|---------|-------|---------|--------|---------|
 |1|What type of machine you require?|Automatic mixing machine?|yes| | |
@@ -13,3 +15,36 @@
 |10|do the spices should mix in proper measurement?|Yes|Yes| | |
 |11|What is the maximum time for mixing of the spices?|5 mins| | |Yes|
 |12|How many different type of spice you want to add in 1 time?|4|Yes| | | 
+### 1.2 Identifying Client's Objective
+Step 1:Prepare a list of design objectives
+|Sl.no|objectives|
+|-----|---------|
+|1|Automatic mixing machine|
+|2|different type of spice mixing|
+|3|
+|4|
+|5|
+#### Problem definition version 1.1:-
+
+
+###  1.3 Identify Constraints
+Step 2:Prepare a list of design constraints
+|Sl.no|Constraints|
+|-----|---------|
+|1|The cost must be less than 3000Rs|
+|2|Dimensions 3 cubic feet|
+|3|It should mix 3kg at a time|
+|4|
+|5|
+#### Problem definition version 1.2:-
+
+### 1.4 Establish Functions
+|Sl.no|Constraints|
+|-----|---------|
+|1|speed regulation for spice intaking|
+|2|
+|3|
+|4|
+#### Problem definition version 1.3:-
+
+
