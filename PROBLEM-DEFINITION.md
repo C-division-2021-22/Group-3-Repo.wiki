@@ -12,4 +12,4 @@
 |9|within how many days you want this machine?|15 days| | |Yes|
 |10|do the spices should mix in proper measurement?|Yes|Yes| | |
 |11|What is the maximum time for mixing of the spices?|5 mins| | |Yes|
-|12|How many different type of spice you want to add in 1 time?|6|Yes| | | 
+|12|How many different type of spice you want to add in 1 time?|4|Yes| | | 
