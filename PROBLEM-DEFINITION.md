@@ -40,7 +40,7 @@ Step 2:Prepare a list of design constraints
 |4|It should only mixes the dry spice powder|
 |5|The machine should be completed within 15 days|
 #### Problem definition version 1.2:-
-         Design an automatic mixing machine which should not exceed the volume of 3 cubic feet. It should be capable of mixing mutiple dry spices at a time, with an mixing capacity of 5 kg. The budget of build must not exceed 3000Rs.The machine should be completed within 15  days.
+ Design an automatic mixing machine which should not exceed the volume of 3 cubic feet. It should be capable of mixing mutiple dry spices at a time. The budget of build must not exceed 3000Rs.The machine should be completed within 15  days.
 
 ### 1.4 Establish Functions
 |Sl.no|Functions|
