@@ -24,7 +24,7 @@ Step 1:Prepare a list of design objectives
 |-----|---------|
 |1|Automatic mixing machine|
 |2|different type of spice mixing|
-|3|
+|3|Rquired machines are five|
 |4|
 |5|
 #### Problem definition version 1.1:-
@@ -37,15 +37,15 @@ Step 2:Prepare a list of design constraints
 |1|The cost must be less than 3000Rs|
 |2|Dimensions 3 cubic feet|
 |3|It should mix 3kg at a time|
-|4|
+|4|It should only mixes the dry spice powder|
 |5|
 #### Problem definition version 1.2:-
 
 ### 1.4 Establish Functions
-|Sl.no|Constraints|
+|Sl.no|Functions|
 |-----|---------|
-|1|speed regulation for spice intaking|
-|2|
+|1|speed regulation of spice intaking|
+|2|It should have to control overloading of voltage|
 |3|
 |4|
 #### Problem definition version 1.3:-
