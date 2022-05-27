@@ -36,7 +36,7 @@ Step 2:Prepare a list of design constraints
 |-----|---------|
 |1|The cost must be less than 3000Rs|
 |2|Dimensions 3 cubic feet|
-|3|It should mix 3kg at a time|
+|3|It should mix 5kg at a time|
 |4|It should only mixes the dry spice powder|
 |5|
 #### Problem definition version 1.2:-
