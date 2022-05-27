@@ -38,7 +38,7 @@ Step 2:Prepare a list of design constraints
 |2|Dimensions 3 cubic feet|
 |3|It should mix within  5 minutes|
 |4|It should only mixes the dry spice powder|
-|5|
+|5|The machine should be completed within 15 days|
 #### Problem definition version 1.2:-
 
 ### 1.4 Establish Functions
