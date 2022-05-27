@@ -14,7 +14,10 @@ A hotel needs a spice mixing/barbeque spice mixing machine so that it can reduce
 |9|within how many days you want this machine?|15 days| | |Yes|
 |10|do the spices should mix in proper measurement?|Yes|Yes| | |
 |11|What is the maximum time for mixing of the spices?|5 mins| | |Yes|
-|12|How many different type of spice you want to add in 1 time?|4|Yes| | | 
+|12|How many different type of spice you want to add in 1 time?|4|Yes| | |
+|13|Do you need a overload button|Yes| |Yes| |
+|14|What extra features do you need?|Yes| |Yes| |
+|15|Do you need indication of mixing completion?|Yes| |Yes| | 
 ###  1.2 Identifying Client's Objective
 Step 1:Prepare a list of design objectives
 |Sl.no|objectives|
