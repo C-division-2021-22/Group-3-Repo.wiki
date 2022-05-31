@@ -29,8 +29,9 @@ Step 1:Prepare a list of design objectives
 |2|different type of spice mixing|
 |3|Required machines are five|
 |4|It should mix 5kg at a time|
-|5|
-#### Problem definition version 1.1:-
+|5|The machine should be user friendly|
+
+#### Problem definition version 1.1:-Design five  automatic spice mixing machine, which should be capable of mixing multiple dry spices, it should be user friendly and It should mix 5kg at a time.
 
 
 ###  1.3 Identify Constraints
@@ -51,9 +52,10 @@ Step 2:Prepare a list of design constraints
 |-----|---------|
 |1|speed regulation of spice intaking|
 |2|It should have to control overloading of voltage|
-|3|It should be light weight
-|4|It should be an solar dependent machine
+|3|It should be light weight|
+|4|It should be an solar dependent machine|
+|5|It should indicate that the mixture is complete|
 #### Problem definition version 1.3:-
-
+Design an automatic mixing machine which should indicate  when the process is complete.It should be an solar dependent machine with light weight and It should have to control overloading of voltage.
 
 
