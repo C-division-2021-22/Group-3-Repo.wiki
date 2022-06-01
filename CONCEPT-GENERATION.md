@@ -5,6 +5,6 @@
 |-----|--------|------|------|------|
 |1|Shape of the machine||||
 |2|Portable||||
-|3|Indicate mixing completion||||
+|3|Type of indication after completion of task||||
 |4|Type of power supply||||
 |5|Type of spice container||||
