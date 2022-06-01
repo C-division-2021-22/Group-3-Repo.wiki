@@ -4,7 +4,7 @@
 |Sl.no|Function|Mean 1|Mean 2|Mean 3|
 |-----|--------|------|------|------|
 |1|Shape of the machine||||
-|2|Portable||||
+|2|Types of sensors used||||
 |3|Type of indication after completion of task||||
 |4|Type of power supply||||
 |5|Type of spice container||||
