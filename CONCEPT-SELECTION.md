@@ -1,6 +1,6 @@
 |REFERENCE:AUTOMATIC SPICE MIXING MACHINE
 |-----------------------------------------|
-|https://images.app.goo.gl/WS5zgzHTuNomKms99|
+|https://www.indiamart.com/proddetail/spice-mixing-machine-23372091155.html|
 
 
 
