@@ -7,12 +7,13 @@ https://www.indiamart.com/proddetail/spice-mixing-machine-23372091155.html
 
 
 
-|Sl.no|Objective|Mahesh|Prajwal|Reference|Vaishnavi|Parvati|
-|-----|---------|------|-------|---------|---------|-------|
-|1|Asthetics||||||
-|2|cost||||||
-|3|Instalation||||||
-|4|Ease of use||||||
-|5|Maintaince||||||
-|6|Space||||||
-|7|Portable||||||
+|SL.no|Design objective|weightage|Mahesh(D1)|Prajwal(D2)|Reference(D3)|Vaishnavi(D4)|Parvati(D5)|
+|-----|----------------|---------|------|-------|---------|---------|-------|
+|1|Asthetic|4|+|+||-|++|
+|2|Cost|2|++|++||+|-|
+|3|Installation|4|-|+||+|+|
+|4|Ease of use|3|+|+||+|+|
+|5|Maintaince|5|++|+||+|-|
+|6|Space|3|-|-||+|+|
+|7|Portable|3|-|-||-|-|
+|8|Total|||||||
