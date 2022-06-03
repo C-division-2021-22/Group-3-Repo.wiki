@@ -1,3 +1,9 @@
+|REFERENCE:AUTOMATIC SPICE MIXING MACHINE
+|-----------------------------------------|
+|https://images.app.goo.gl/WS5zgzHTuNomKms99|
+
+
+
 |Sl.no|Objective|Mahesh|Prajwal|Reference|Vaishnavi|Parvati|
 |-----|---------|------|-------|---------|---------|-------|
 |1|Asthetics||||||
