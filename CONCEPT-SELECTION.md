@@ -3,7 +3,7 @@
 |![IMAGE4](https://user-images.githubusercontent.com/105493718/171831530-bac5f801-0a39-445d-b995-79c67a2c4f1d.jpeg)|
 
 
-|https://www.indiamart.com/proddetail/spice-mixing-machine-23372091155.html|
+https://www.indiamart.com/proddetail/spice-mixing-machine-23372091155.html
 
 
 
