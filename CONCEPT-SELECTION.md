@@ -13,7 +13,7 @@ https://www.indiamart.com/proddetail/spice-mixing-machine-23372091155.html
 |2|Cost|2|++|++||+|-|
 |3|Installation|4|-|+||+|+|
 |4|Ease of use|3|+|+||+|+|
-|5|Maintaince|5|++|+||+|-|
-|6|Space|3|-|-||+|+|
+|5|Maintaince|5|+|+||+|-|
+|6|Space|3|-|+||+|+|
 |7|Portable|3|-|-||-|-|
 |8|Total|||||||
